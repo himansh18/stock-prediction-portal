@@ -1,11 +1,17 @@
 import { useState } from 'react'
+import './assets/css/style.css'
+import Header from './component/header'
+import Main from './component/main'
+import Footer from './component/Footer'
 
 
 function App() {
 
   return (
     <>
-      <h1>React Frontend</h1>
+    <Header />
+    <Main />
+    <Footer />
     </>
   )
 }
